@@ -1,0 +1,8 @@
+{
+  "scope": "时区偏移名称本地化格式化器，校验 UTC 偏移范围 [-720, +840] 分钟并计算标准/夏令时实际小时与分钟分量。",
+  "domain": "UTC 基准偏移、夏令时开关与越界值共 48 组时区显示验证。",
+  "mutant": [
+    "    let eff = offset_min + (if dst { 60 } else { 0 });",
+    "    let eff = offset_min;"
+  ]
+}
