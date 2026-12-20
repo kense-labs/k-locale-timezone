@@ -1,7 +1,7 @@
 namespace locale_timezone;
 
 import std;
-import .internal.core;
+import .internal.locale_timezone_core;
 
 struct ZoneDisplay {
     ok:      bool = false,
@@ -22,6 +22,6 @@ fn display_zone(offset_min: i64, dst: bool) -> ZoneDisplay {
         return ZoneDisplay { ok: false, rc: 1, .. };
     }
     let eff = offset_min + (if dst { 60 } else { 0 });
-    let mag = core::abs_i64(eff);
+    let mag = locale_timezone_core::abs_i64(eff);
     return ZoneDisplay { ok: true, rc: 0, east: eff >= 0, hours: mag / 60, minutes: mag % 60 };
 }
