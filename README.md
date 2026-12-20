@@ -1,6 +1,6 @@
 # k-locale-timezone
 
-K1314 · 时区名称本地化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1314 · 时区名称本地化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 时区偏移名称本地化格式化器，校验 UTC 偏移范围 [-720, +840] 分钟并计算标准/夏令时实际小时与分钟分量。
 
@@ -11,7 +11,7 @@ K1314 · 时区名称本地化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_timezone;`：
 
 ```sh
-k add kense-labs/k-locale-timezone --version "^0.1.0"
+k add kense-labs/k-locale-timezone --version "^0.1.1"
 k lock
 k audit
 ```
