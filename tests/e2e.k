@@ -11,5 +11,8 @@ fn main() {
 
     let ist = locale_timezone::display_zone(330, false);
     assert(ist.ok && ist.east && ist.hours == 5 && ist.minutes == 30);
+    assert(locale_timezone::timezone_diagnostic(0) == "ok");
+    assert(locale_timezone::timezone_diagnostic(1) == "utc_offset_out_of_range");
+    assert(locale_timezone::timezone_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
