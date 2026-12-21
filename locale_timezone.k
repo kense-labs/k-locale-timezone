@@ -11,13 +11,13 @@ struct ZoneDisplay {
     minutes: i64  = 0,
 }
 
-fn timezone_diagnostic(rc: i64) -> const u8[:] {
+inline fn timezone_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "utc_offset_out_of_range"; }
     return "unknown_error";
 }
 
-fn display_zone(offset_min: i64, dst: bool) -> ZoneDisplay {
+inline fn display_zone(offset_min: i64, dst: bool) -> ZoneDisplay {
     if offset_min < -720 || offset_min > 840 {
         return ZoneDisplay { ok: false, rc: 1, .. };
     }
